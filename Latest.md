@@ -1,13 +1,13 @@
 # Latest Autobuilds
 
-[linux64-gpl-4.4](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-12-28/ffmpeg-n4.4-78-g2c7778336c-linux64-gpl-4.4.tar.xz)
+[linux64-nonfree-4.4](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-16-31/ffmpeg-n4.4-78-g502f91b8b0-linux64-nonfree-4.4.tar.xz)
 
-[linux64-gpl](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-12-28/ffmpeg-N-102791-g212633bcc8-linux64-gpl.tar.xz)
+[linux64-nonfree](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-16-31/ffmpeg-N-102791-geb86f3ae86-linux64-nonfree.tar.xz)
 
-[win32-gpl-shared-4.4](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-12-28/ffmpeg-n4.4-78-ge57230cd35-win32-gpl-shared-4.4.zip)
+[win32-nonfree-shared-4.4](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-16-31/ffmpeg-n4.4-78-g6dc4f9b8e1-win32-nonfree-shared-4.4.zip)
 
-[win32-gpl-shared](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-12-28/ffmpeg-N-102791-g617b812066-win32-gpl-shared.zip)
+[win32-nonfree-shared](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-16-31/ffmpeg-N-102791-g3994a756a3-win32-nonfree-shared.zip)
 
-[win64-gpl-shared-4.4](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-12-28/ffmpeg-n4.4-78-gd252915a3a-win64-gpl-shared-4.4.zip)
+[win64-nonfree-shared-4.4](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-16-31/ffmpeg-n4.4-78-g3e59fc6a0a-win64-nonfree-shared-4.4.zip)
 
-[win64-gpl-shared](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-12-28/ffmpeg-N-102791-g90dd2eaa5a-win64-gpl-shared.zip)
+[win64-nonfree-shared](https://github.com/nihil-admirari/FFmpeg-With-VP9-Timestamp-Fix/releases/download/autobuild-2021-06-24-16-31/ffmpeg-N-102791-gc9745f8081-win64-nonfree-shared.zip)
