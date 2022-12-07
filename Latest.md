@@ -1,25 +1,25 @@
 # Latest Autobuilds
 
-[linux64-gpl-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-n5.1.2-8-g5746987bad-linux64-gpl-5.1.tar.xz)
+[linux64-gpl-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-n5.1.2-8-g5746987bad-linux64-gpl-5.1.tar.xz)
 
-[linux64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-N-109363-g6c814093d8-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-N-109379-g2eb7151261-linux64-gpl.tar.xz)
 
-[linuxarm64-gpl-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-n5.1.2-8-g5746987bad-linuxarm64-gpl-5.1.tar.xz)
+[linuxarm64-gpl-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-n5.1.2-8-g5746987bad-linuxarm64-gpl-5.1.tar.xz)
 
-[linuxarm64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-N-109363-g6c814093d8-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-N-109379-g2eb7151261-linuxarm64-gpl.tar.xz)
 
-[win32-gpl-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-n5.1.2-8-g5746987bad-win32-gpl-5.1.zip)
+[win32-gpl-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-n5.1.2-8-g5746987bad-win32-gpl-5.1.zip)
 
-[win32-gpl-shared-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-n5.1.2-8-g5746987bad-win32-gpl-shared-5.1.zip)
+[win32-gpl-shared-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-n5.1.2-8-g5746987bad-win32-gpl-shared-5.1.zip)
 
-[win32-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-N-109363-g6c814093d8-win32-gpl-shared.zip)
+[win32-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-N-109379-g2eb7151261-win32-gpl-shared.zip)
 
-[win32-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-N-109363-g6c814093d8-win32-gpl.zip)
+[win32-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-N-109379-g2eb7151261-win32-gpl.zip)
 
-[win64-gpl-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-n5.1.2-8-g5746987bad-win64-gpl-5.1.zip)
+[win64-gpl-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-n5.1.2-8-g5746987bad-win64-gpl-5.1.zip)
 
-[win64-gpl-shared-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-n5.1.2-8-g5746987bad-win64-gpl-shared-5.1.zip)
+[win64-gpl-shared-5.1](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-n5.1.2-8-g5746987bad-win64-gpl-shared-5.1.zip)
 
-[win64-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-N-109363-g6c814093d8-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-N-109379-g2eb7151261-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-05-12-57/ffmpeg-N-109363-g6c814093d8-win64-gpl.zip)
+[win64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2022-12-07-14-24/ffmpeg-N-109379-g2eb7151261-win64-gpl.zip)
