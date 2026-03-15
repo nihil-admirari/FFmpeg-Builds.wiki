@@ -1,17 +1,17 @@
 # Latest Autobuilds
 
-[linux64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-14-14-29/ffmpeg-N-123477-g5640bd3a4f-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-15-14-28/ffmpeg-N-123498-g482395f830-linux64-gpl.tar.xz)
 
-[linuxarm64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-14-14-29/ffmpeg-N-123477-g5640bd3a4f-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-15-14-28/ffmpeg-N-123498-g482395f830-linuxarm64-gpl.tar.xz)
 
-[win32-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-14-14-29/ffmpeg-N-123477-g5640bd3a4f-win32-gpl-shared.zip)
+[win32-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-15-14-28/ffmpeg-N-123498-g482395f830-win32-gpl-shared.zip)
 
-[win32-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-14-14-29/ffmpeg-N-123477-g5640bd3a4f-win32-gpl.zip)
+[win32-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-15-14-28/ffmpeg-N-123498-g482395f830-win32-gpl.zip)
 
-[win64-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-14-14-29/ffmpeg-N-123477-g5640bd3a4f-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-15-14-28/ffmpeg-N-123498-g482395f830-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-14-14-29/ffmpeg-N-123477-g5640bd3a4f-win64-gpl.zip)
+[win64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-15-14-28/ffmpeg-N-123498-g482395f830-win64-gpl.zip)
 
-[winarm64-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-14-14-29/ffmpeg-N-123477-g5640bd3a4f-winarm64-gpl-shared.zip)
+[winarm64-gpl-shared](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-15-14-28/ffmpeg-N-123498-g482395f830-winarm64-gpl-shared.zip)
 
-[winarm64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-14-14-29/ffmpeg-N-123477-g5640bd3a4f-winarm64-gpl.zip)
+[winarm64-gpl](https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-03-15-14-28/ffmpeg-N-123498-g482395f830-winarm64-gpl.zip)
